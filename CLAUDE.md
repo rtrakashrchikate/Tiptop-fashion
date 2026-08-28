@@ -6,8 +6,12 @@ plus Instagram DM orders with Pan India shipping. This repo holds marketing work
 ## Read this first
 
 **[BUSINESS.md](./BUSINESS.md)** is the source of truth for business facts — products,
-pricing, location, channels, customer reviews, and brand voice. Read it before producing
-any marketing output.
+pricing, location, channels, Instagram analytics, customer reviews, and brand voice.
+**[FOOTFALL-PLAN.md](./FOOTFALL-PLAN.md)** is the active strategy. Read both before
+producing any marketing output.
+
+The goal is **footfall** to the Pimple Gurav shop — not reach, not followers, not Pan
+India shipping. Judge every suggestion against whether it gets someone through the door.
 
 It separates **Confirmed** facts from **Unknown** gaps. Do not invent values for anything
 under Unknown — ask instead. In particular, don't guess at follower counts, revenue,

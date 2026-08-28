@@ -78,24 +78,50 @@ No website. No catalogue. No marketplace presence. Every order is handled by han
 
 **53 posts · 1,675 followers · 1 following**
 
-Reel views, most recent nine:
+#### Account analytics — last month (Jul 2026)
 
-| | | |
+| Metric | Value | MoM |
 | --- | --- | --- |
-| 4,580 | 5,951 | 10,000 |
-| 5,930 | 6,299 | 8,096 |
-| 6,649 | **41,800** | **28,800** |
+| Views | 164.5K *(1.3K of it Facebook)* | ↓ 39.8% |
+| Reach (unique accounts) | 63.7K | ↓ 36.9% |
+| Content interactions | 7.8K | ↓ 44.7% |
+| Profile visits | 3.3K | ↓ 44.3% |
+| Follows | 367 *(60 unfollows → net +307)* | ↓ 48.6% |
+| **Link clicks** | **12** | ↑ 100% |
+| **Messaging contacts** | **0** | 0% |
 
-Median ≈ **6,600**, roughly **4× the follower count**. Two clear outliers.
+Ads: **none ever run.** An ad account exists in the name of **Ritesh Chaudhary** with
+zero spend.
 
-**41.8K — the retention hook.** *"Girls, हा Reel Skip करू नका! ‼️ ₹199 ‼️ मध्ये इतका
-Premium Korean Trouser? शेवटपर्यंत बघा. तुम्हालाच विश्वास बसणार नाही!"* — don't-skip
-open, price-disbelief premise, explicit watch-to-the-end instruction.
+#### Follower vs non-follower
 
-**28.8K — the dated giveaway.** *"GIRLFRIENDS DAY ALERT! GIRLS, 1st AUGUST ला KOREAN
-SKIRT ‼️ FREE ‼️ मिळणार!"*
+| | Followers | Non-followers |
+| --- | --- | --- |
+| Views | 17,752 (11%) | 143,665 (89%) |
+| Reach | 1,452 (2%) | 62,227 (98%) |
 
-Everything in the 4.5K–10K band is a straight product showcase.
+#### The funnel
+
+```
+63,700  reach
+ 3,300  profile visits      5.2% of reach
+   367  follows            11.1% of profile visits
+    12  link clicks         0.36% of profile visits
+     0  DM conversations
+```
+
+Reach → profile visit is healthy. Everything after it collapses. 3,300 people opened the
+profile and 12 tapped the WhatsApp link.
+
+*Caveat on the 0:* the bio link is `wa.me`, so conversations that start there happen on
+WhatsApp and Instagram can't count them. But link clicks cap that at ~12 for the month.
+Verify against the real DM inbox before treating 0 as literal.
+
+Top reels by views: 28.9K · 15.8K · 13.7K · 13.3K · 12.6K · 11.4K
+Busiest messaging day last week: **Saturday, 16 Aug**
+
+Everything fell 37–49% together, which usually means posting volume dropped rather than
+a reach penalty. Confirm against July posting cadence.
 
 ### Content format
 
@@ -180,15 +206,24 @@ women's clothing store; the review that names a person names Ms. Tina.
 
 ---
 
+## Stated goal
+
+**More footfall.** Walk-ins to the Pimple Gurav shop. See [FOOTFALL-PLAN.md](./FOOTFALL-PLAN.md).
+
+---
+
 ## Unknown — needs answering
 
 - Split between walk-in revenue and DM/shipping revenue
 - Average bill — is ₹199 the floor or the norm?
 - Weekly footfall and DM order volume; how many DMs convert
-- Is @the_ritesh_chaudhary126 the owner, a family member, or a paid creator?
+- Is @the_ritesh_chaudhary126 the owner, a family member, or a paid creator? (the ad
+  account is in his name)
 - Is wholesale active, and who buys?
 - Customer age range and occasion mix (college / working / occasion wear)
 - Own label or sourced stock, and from where
 - How stock turns over — how often genuinely new designs land
 - Facebook page activity
-- **The actual goal**: more footfall, more DM orders, or higher spend per customer
+- **Audience location split — the single most important missing number.** Instagram
+  Insights → Audience → Top locations. What % of the 63.7K reach is in Pune/PCMC?
+- Whether posting volume dropped in July (would explain the uniform ~40% decline)
