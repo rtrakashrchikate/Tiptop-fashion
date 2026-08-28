@@ -141,7 +141,7 @@ praise is invisible. Test three reels with her styling a customer. Your Google r
 visit a shop instead of buying online.
 
 **Make plus-size findable.** Not a caption line — a stated, repeated thing.
-*"XXL, XXL, 3XL — सगळं मिळेल."* A woman who can't find her size elsewhere will travel
+*"XL, XXL, 3XL — सगळं मिळेल."* A woman who can't find her size elsewhere will travel
 across PCMC for a shop that reliably has it, and will come back monthly.
 
 ---
